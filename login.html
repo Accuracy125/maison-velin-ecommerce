@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Sign in — Maison Vélin" />
+    <title>Log in — Maison Vélin</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Outfit:wght@200;300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css?v=3" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a href="index.html" class="logo">Maison <span>Vélin</span></a>
+        <button
+          type="button"
+          class="nav-toggle"
+          data-nav-toggle
+          aria-expanded="false"
+          aria-controls="site-nav"
+          aria-label="Open menu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <nav id="site-nav" class="site-nav" data-nav-panel aria-label="Primary">
+          <a href="index.html">Home</a>
+          <a href="shop.html">Collection</a>
+          <a href="about.html">Atelier</a>
+          <a href="about.html#contact">Contact</a>
+          <div class="nav-auth nav-auth--mobile" data-auth-slot-mobile aria-label="Account"></div>
+        </nav>
+        <div class="nav-actions">
+          <div class="nav-auth" data-auth-slot></div>
+          <a href="cart.html" class="cart-link" aria-label="Shopping cart">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <path d="M6 6h15l-1.5 9h-12z" />
+              <path d="M6 6L5 3H2" />
+              <circle cx="9" cy="20" r="1" />
+              <circle cx="18" cy="20" r="1" />
+            </svg>
+            <span class="visually-hidden">Items in cart:</span>
+            <span data-cart-count class="is-empty" aria-label="Cart empty">0</span>
+          </a>
+        </div>
+      </div>
+    </header>
+    <div class="nav-backdrop" data-nav-backdrop aria-hidden="true"></div>
+
+    <main class="auth-page">
+      <div class="auth-card">
+        <h1>Welcome back</h1>
+        <p class="section-lead">Sign in to your Maison Vélin account.</p>
+        <form data-login-form novalidate>
+          <div class="form-row">
+            <label class="form-label" for="login-email">Email</label>
+            <input class="input" type="email" id="login-email" name="email" autocomplete="email" required />
+          </div>
+          <div class="form-row">
+            <label class="form-label" for="login-password">Password</label>
+            <input
+              class="input"
+              type="password"
+              id="login-password"
+              name="password"
+              autocomplete="current-password"
+              required
+            />
+          </div>
+          <button type="submit" class="btn btn--primary" style="width: 100%; margin-top: var(--space-sm)">
+            Log in
+          </button>
+          <p class="form-status" data-auth-status hidden role="alert"></p>
+        </form>
+        <p class="auth-alt">New here? <a href="signup.html">Create an account</a></p>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <div>
+          <div class="footer-brand">Maison Vélin</div>
+          <p class="footer-tag">Accounts require the Node server and MySQL (see README).</p>
+        </div>
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="shop.html">Collection</a></li>
+            <li><a href="about.html">Atelier</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Concierge</h4>
+          <ul>
+            <li><a href="about.html#contact">Contact</a></li>
+            <li><a href="cart.html">Cart</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="footer-copy">© Maison Vélin. Demonstration storefront — not a real merchant.</p>
+    </footer>
+
+    <script src="js/cart.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/auth-ui.js"></script>
+    <script src="js/auth-login.js"></script>
+  </body>
+</html>

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Maison Vélin — atelier, values, and contact." />
+    <title>Atelier &amp; Contact — Maison Vélin</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Outfit:wght@200;300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css?v=3" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a href="index.html" class="logo">Maison <span>Vélin</span></a>
+        <button
+          type="button"
+          class="nav-toggle"
+          data-nav-toggle
+          aria-expanded="false"
+          aria-controls="site-nav"
+          aria-label="Open menu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <nav id="site-nav" class="site-nav" data-nav-panel aria-label="Primary">
+          <a href="index.html">Home</a>
+          <a href="shop.html">Collection</a>
+          <a href="about.html" class="is-active">Atelier</a>
+          <a href="#contact">Contact</a>
+          <div class="nav-auth nav-auth--mobile" data-auth-slot-mobile aria-label="Account"></div>
+        </nav>
+        <div class="nav-actions">
+          <div class="nav-auth" data-auth-slot></div>
+          <a href="cart.html" class="cart-link" aria-label="Shopping cart">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <path d="M6 6h15l-1.5 9h-12z" />
+              <path d="M6 6L5 3H2" />
+              <circle cx="9" cy="20" r="1" />
+              <circle cx="18" cy="20" r="1" />
+            </svg>
+            <span class="visually-hidden">Items in cart:</span>
+            <span data-cart-count class="is-empty" aria-label="Cart empty">0</span>
+          </a>
+        </div>
+      </div>
+    </header>
+    <div class="nav-backdrop" data-nav-backdrop aria-hidden="true"></div>
+
+    <main>
+      <header class="about-hero">
+        <p class="eyebrow reveal">Since 1987</p>
+        <h1 class="reveal">The atelier</h1>
+        <p class="section-lead reveal" style="margin: 0 auto">
+          We are a house of small fires — each bench lit for one object at a time. Paris-rooted, globally
+          worn.
+        </p>
+      </header>
+
+      <div class="about-grid">
+        <div class="about-prose reveal">
+          <h2>Our story</h2>
+          <p>
+            Maison Vélin began when master goldsmith Élodie Vélin left the grandes maisons to pursue slower
+            cadences. What started as a bench for friends became a quiet destination for collectors who wanted
+            pieces that whispered instead of announced.
+          </p>
+          <p>
+            Today we unite horology and high jewelry under one roof: watches regulated in-house, chains woven
+            link by link, and bespoke commissions that can take seasons to complete. We publish limited
+            drops online so that distance never means disconnection.
+          </p>
+          <h2>Values</h2>
+          <p>
+            <strong style="color: var(--text)">Integrity of material.</strong> We trace every alloy and stone.
+            <strong style="color: var(--text)">Longevity of form.</strong> We design for decades, not quarters.
+            <strong style="color: var(--text)">Discretion.</strong> Your pieces are yours — we are guardians
+            of craft, not billboards.
+          </p>
+        </div>
+
+        <div class="contact-panel reveal" id="contact">
+          <h2>Concierge</h2>
+          <p style="color: var(--text-muted); margin-bottom: var(--space-lg); font-size: 0.95rem">
+            Private viewings, sizing, engraving, and bespoke inquiries. We reply within one business day.
+          </p>
+          <form data-contact-form novalidate>
+            <div class="form-row">
+              <label class="form-label" for="contact-name">Name</label>
+              <input class="input" type="text" id="contact-name" name="name" autocomplete="name" required />
+            </div>
+            <div class="form-row">
+              <label class="form-label" for="contact-email">Email</label>
+              <input
+                class="input"
+                type="email"
+                id="contact-email"
+                name="email"
+                autocomplete="email"
+                required
+              />
+            </div>
+            <div class="form-row">
+              <label class="form-label" for="contact-message">Message</label>
+              <textarea class="textarea" id="contact-message" name="message" required></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary">Send message</button>
+            <p class="form-status" data-form-status hidden role="status"></p>
+          </form>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <div>
+          <div class="footer-brand">Maison Vélin</div>
+          <p class="footer-tag">High jewelry and horology. By appointment and online.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="shop.html">Collection</a></li>
+            <li><a href="about.html">Atelier</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Concierge</h4>
+          <ul>
+            <li><a href="login.html">Log in</a></li>
+            <li><a href="signup.html">Sign up</a></li>
+            <li><a href="about.html#contact">Contact</a></li>
+            <li><a href="cart.html">Cart</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="footer-copy">© Maison Vélin. Demonstration storefront — not a real merchant.</p>
+    </footer>
+
+    <script src="js/products.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/auth-ui.js"></script>
+    <script src="js/about.js"></script>
+  </body>
+</html>

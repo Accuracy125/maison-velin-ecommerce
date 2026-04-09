@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Maison Vélin — high jewelry, watches, and objet d’art. Discover our collections."
+    />
+    <title>Maison Vélin — High Jewelry &amp; Timepieces</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Outfit:wght@200;300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css?v=3" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a href="index.html" class="logo">Maison <span>Vélin</span></a>
+        <button
+          type="button"
+          class="nav-toggle"
+          data-nav-toggle
+          aria-expanded="false"
+          aria-controls="site-nav"
+          aria-label="Open menu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <nav id="site-nav" class="site-nav" data-nav-panel aria-label="Primary">
+          <a href="index.html" class="is-active">Home</a>
+          <a href="shop.html">Collection</a>
+          <a href="about.html">Atelier</a>
+          <a href="about.html#contact">Contact</a>
+          <div class="nav-auth nav-auth--mobile" data-auth-slot-mobile aria-label="Account"></div>
+        </nav>
+        <div class="nav-actions">
+          <div class="nav-auth" data-auth-slot></div>
+          <a href="cart.html" class="cart-link" aria-label="Shopping cart">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <path d="M6 6h15l-1.5 9h-12z" />
+              <path d="M6 6L5 3H2" />
+              <circle cx="9" cy="20" r="1" />
+              <circle cx="18" cy="20" r="1" />
+            </svg>
+            <span class="visually-hidden">Items in cart:</span>
+            <span data-cart-count class="is-empty" aria-label="Cart empty">0</span>
+          </a>
+        </div>
+      </div>
+    </header>
+    <div class="nav-backdrop" data-nav-backdrop aria-hidden="true"></div>
+
+    <main>
+      <!-- Hero: editorial full-bleed with slow parallax feel -->
+      <section class="hero">
+        <div class="hero__bg" aria-hidden="true">
+          <img
+            src="assets/catalog/hero.jpg"
+            alt=""
+            width="1920"
+            height="1080"
+          />
+        </div>
+        <div class="hero__overlay"></div>
+        <div class="hero__content">
+          <div class="hero__line"></div>
+          <h1>Light, caught in metal</h1>
+          <p class="hero__sub">
+            Rare pieces for those who dress in quiet confidence — watches, chains, and goldwork from our
+            Paris atelier.
+          </p>
+          <div class="hero__cta">
+            <a href="shop.html" class="btn btn--primary">View collection</a>
+            <a href="about.html" class="btn btn--ghost">Our story</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Featured collections -->
+      <section class="section" id="collections">
+        <p class="eyebrow reveal">Curated</p>
+        <h2 class="section-title reveal">Featured collections</h2>
+        <p class="section-lead reveal">
+          Each line is edited like a chapter: finite, intentional, and never repeated in the same way twice.
+        </p>
+        <div class="collections" style="margin-top: var(--space-xl)">
+          <article class="collection-card reveal">
+            <div class="collection-card__media">
+              <img
+                src="assets/catalog/01.jpg"
+                alt=""
+                loading="lazy"
+                width="600"
+                height="800"
+              />
+            </div>
+            <div class="collection-card__body">
+              <h3>Chronograph</h3>
+              <p>Mechanical poetry for the wrist — ceramic, steel, and moonlight dials.</p>
+              <a class="collection-card__link" href="shop.html">Explore watches</a>
+            </div>
+          </article>
+          <article class="collection-card reveal">
+            <div class="collection-card__media">
+              <img
+                src="assets/catalog/col2.jpg"
+                alt=""
+                loading="lazy"
+                width="600"
+                height="800"
+              />
+            </div>
+            <div class="collection-card__body">
+              <h3>Goldwork</h3>
+              <p>Bracelets and chains hand-finished so every link catches its own horizon.</p>
+              <a class="collection-card__link" href="shop.html">Explore jewelry</a>
+            </div>
+          </article>
+          <article class="collection-card reveal">
+            <div class="collection-card__media">
+              <img
+                src="assets/catalog/col3.jpg"
+                alt=""
+                loading="lazy"
+                width="600"
+                height="800"
+              />
+            </div>
+            <div class="collection-card__body">
+              <h3>Silhouette</h3>
+              <p>Anklets and fine layers designed to move with you — never to shout.</p>
+              <a class="collection-card__link" href="shop.html">Explore silhouette</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Brand storytelling -->
+      <section class="story-band">
+        <div class="story-band__visual reveal">
+          <img
+            src="assets/catalog/story.jpg"
+            alt=""
+            loading="lazy"
+            width="800"
+            height="1000"
+          />
+          <span class="story-band__frame" aria-hidden="true"></span>
+        </div>
+        <div class="story-band__text reveal">
+          <p class="eyebrow">The atelier</p>
+          <h2 class="section-title">Craft is our only luxury</h2>
+          <p class="section-lead">
+            Maison Vélin was founded on a single conviction: that true luxury is felt before it is seen. Our
+            smiths and watchmakers work in small circles — no seasons rushed, no story borrowed.
+          </p>
+          <p class="section-lead" style="margin-top: var(--space-md)">
+            Every piece leaves with a serial etched by hand and a lifetime care promise. We do not chase
+            trends; we archive them.
+          </p>
+          <div class="values">
+            <div class="value-pill">
+              <strong>Provenance</strong>
+              <span>Ethically sourced metals and stones, documented from mine to mount.</span>
+            </div>
+            <div class="value-pill">
+              <strong>Patina</strong>
+              <span>Finishes chosen to age beautifully with the wearer.</span>
+            </div>
+            <div class="value-pill">
+              <strong>Silence</strong>
+              <span>No logos at a shout — only signatures for those who know.</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <div>
+          <div class="footer-brand">Maison Vélin</div>
+          <p class="footer-tag">High jewelry and horology. By appointment and online.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="shop.html">Collection</a></li>
+            <li><a href="product.html?id=watch-aurora">Signature watch</a></li>
+            <li><a href="about.html">Atelier</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Concierge</h4>
+          <ul>
+            <li><a href="login.html">Log in</a></li>
+            <li><a href="signup.html">Sign up</a></li>
+            <li><a href="about.html#contact">Contact</a></li>
+            <li><a href="cart.html">Cart</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="footer-copy">© Maison Vélin. Demonstration storefront — not a real merchant.</p>
+    </footer>
+
+    <script src="js/products.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/auth-ui.js"></script>
+  </body>
+</html>
